@@ -1,6 +1,6 @@
 # Microsoft 365 implementation and digital transformation project.
 
-### Microsoft SharePoint Online Implementation and Organizational Information Management Project
+### Microsoft SharePoint Online Implementation and Organizational Information Management
 
 **Project type:** Microsoft 365 | Cloud Collaboration | Document Management | Digital Transformation  
 **Organizational coverage:** Seven departments across six field site office with Country & global head quarter office based in Addis Ababa Et & Los Angeles, CA, USA  
