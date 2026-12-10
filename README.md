@@ -1,6 +1,5 @@
 # Microsoft 365 implementation and digital transformation project.
 
-### Microsoft SharePoint Online Implementation and Organizational Information Management
 
 **Project type:** Microsoft 365 | Cloud Collaboration | Document Management | Digital Transformation  
 **Organizational coverage:** Seven departments across six field site office with Country & global head quarter office based in Addis Ababa Et & Los Angeles, CA, USA  
@@ -14,7 +13,7 @@ The humanitarian aid organization operates from a central headquarters and six f
 
 The organization has six depertiments that are organized into seven departments designating the Senior management team (SMT) as one separate department in this project. The six distinct departiments are  Programs, Finance, Human Resources and Administration, Logistics, Security, and IT. Each department generates, receives, manages, and shares significant amounts of organizational information and documents.
 
-Managing information across headquarters and geographically distributed field offices can create challenges, including:
+Managing information across headquarters and geographically distributed field offices has been creating  challenges, including:
 
 - Fragmented document storage across individual computers and local file servers.
 - Difficulty accessing organizational documents from different field locations.
@@ -24,7 +23,7 @@ Managing information across headquarters and geographically distributed field of
 - Challenges maintaining information security and controlling access to confidential documents.
 - Difficulty preserving institutional knowledge when employees leave the organization.
 
-To address these challenges, the organization intends to implement **Microsoft SharePoint Online** as its centralized document management, intranet, and collaboration platform.
+To address these challenges, the organization intends to implement **Microsoft 365e** as its centralized document management, intranet, and collaboration platform.
 
 ## 2. Project Purpose
 
@@ -37,15 +36,15 @@ The platform will provide departments and field offices with secure, structured,
 The project aims to:
 
 1. Establish a centralized SharePoint Online environment for organizational document management.
-2. Create dedicated SharePoint sites for departments and field offices.
+2. Create dedicated SharePoint sites for departments and sub departiments and field offices.
 3. Facilitate secure document sharing and collaboration between headquarters and field offices.
 4. Establish standardized document libraries, folders, metadata, and naming conventions.
 5. Implement role-based access controls to protect confidential and sensitive information.
-6. Introduce document versioning, approval workflows, and document lifecycle management.
-7. Develop an organizational intranet for sharing announcements, policies, procedures, guidelines, and other institutional resources.
+6. Introduce document versioning, workflows, and document lifecycle management.
+7. Develop an organizational intranet under the global tenant for sharing announcements, policies, procedures, guidelines, and other institutional resources.
 8. Improve information accessibility and organizational communication across all six field locations.
 9. Strengthen institutional knowledge management and document retention.
-10. Integrate SharePoint with Microsoft Teams, OneDrive, and other relevant Microsoft 365 services.
+10.Integrate SharePoint with Microsoft Teams, OneDrive, and other relevant Microsoft 365 services.
 
 ## 4. Organizational Structure and SharePoint Architecture
 
@@ -53,7 +52,7 @@ The project aims to:
 
 The following departments will be accommodated:
 
-- **Country Director (CD)**
+- **Senior managment team (SMT)**
 - **Programs**
   - Grants
   - Monitoring, Evaluation, Accountability and Learning (MEAL)
@@ -72,12 +71,12 @@ The following departments will be accommodated:
 - **Security**
 - **IT**
 - **Six Field Offices**
-  - Field Office 1
-  - Field Office 2
-  - Field Office 3
-  - Field Office 4
-  - Field Office 5
-  - Field Office 6
+  - HQ-Addis Ababa
+  - Bokolomanyo/Somali
+  - Gambella/Gambella
+  - Harar/Harari
+  - Wolayita Sodo/SNNPR
+  - Shashemene/Oromia
 
 ### 4.2 Proposed SharePoint Site Architecture
 
@@ -86,7 +85,7 @@ The proposed SharePoint environment will reflect the organization's departmental
 | SharePoint site | Main purpose |
 |---|---|
 | Organizational Intranet | Organization-wide communication and resources |
-| Country Director | Leadership and management documents |
+| Senior managment twam(SMT) | Leadership and management documents |
 | Programs | Program management and technical documentation |
 | Grants | Donor agreements, proposals and grant reporting |
 | MEAL | Monitoring, evaluation, accountability and learning |
