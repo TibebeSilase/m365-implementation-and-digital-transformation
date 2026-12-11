@@ -1,4 +1,4 @@
-# Microsoft 365 implementation and digital transformation project.
+# Microsoft 365 and SharePoint online implementation project.
 
 
 **Project type:** Microsoft 365 | Cloud Collaboration | Document Management | Digital Transformation  
