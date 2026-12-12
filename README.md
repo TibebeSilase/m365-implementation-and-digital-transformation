@@ -1,9 +1,11 @@
 # Microsoft 365 and SharePoint online implementation project.
 
 
-**Project type:** Microsoft 365 | Cloud Collaboration | Document Management | Digital Transformation  
-**Organizational coverage:** Seven departments across six field site office with Country head quarter office based in Addis Ababa Et & its  regional & global offices in Los Angeles-CA/USA  and Split-Croatia. 
-**Organization type:** Humanitarian aid organization
+**Project type:** *Microsoft 365 | Cloud Collaboration | Document Management | Digital Transformation.* 
+
+**Organizational coverage:** *Seven departments across six field site office with Country head quarter office based in Addis Ababa & its  regional & global offices in Los Angeles-CA/USA  and Split-Croatia.*
+
+**Organization type:** *Humanitarian aid organization*
 
 ---
 
