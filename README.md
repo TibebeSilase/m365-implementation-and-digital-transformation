@@ -11,7 +11,7 @@
 
 ## 1. Project Background
 
-The humanitarian aid organization operates from a central headquarters and six field offices, implementing humanitarian programs and providing support to vulnerable communities.
+Humanitarian aid organizations in Ethiopia operates from a central headquarters in the capital Addis Ababa and six field offices, implementing humanitarian programs/projects  supporting  vulnerable communities.
 
 The organization has six depertiments that are organized into seven departments designating the Senior management team (SMT) as one separate department in this project. The six distinct departiments are  Programs, Finance, Human Resources and Administration, Logistics, Security, and IT. Each department generates, receives, manages, and shares significant amounts of organizational information and documents.
 
