@@ -63,6 +63,9 @@ The following picture shows the code organizational structure *with various conf
 
 The proposed SharePoint environment will reflect the organization's departmental structure and geographical operations.
 
+<img width="1559" height="683" alt="image" src="https://github.com/user-attachments/assets/302dfbe6-3924-49a0-97e0-4960804420ba" />
+
+
 | SharePoint site | Main purpose |
 |---|---|
 | Organizational Intranet | Organization-wide communication and resources |
