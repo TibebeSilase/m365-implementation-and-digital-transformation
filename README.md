@@ -29,7 +29,7 @@ To address these challenges, the organization intends to implement **Microsoft 3
 
 ## 2. Project Purpose
 
-The purpose of this project is to implement Microsoft SharePoint Online as a centralized organizational information management and collaboration platform that connects headquarters and six field offices.
+The purpose of this project is to implement Microsoft SharePoint Online as a centralized organizational information management and collaboration platform consistent with organizational structure with departiment and sub department configuration, projects and their life cycle across all  field site and subsite offices.
 
 The platform will provide departments and field offices with secure, structured, and controlled access to organizational documents, information, resources, and collaborative workspaces.
 
