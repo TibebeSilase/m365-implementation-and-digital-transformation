@@ -84,7 +84,7 @@ The proposed SharePoint environment will reflect the organization's departmental
 | IT | IT policies, assets, systems and technical documentation |
 | Field Offices 1–6 | Field-level operational documents and collaboration |
 
-**Architectural recommendation:** Use a central organizational intranet as the main entry point, with departmental and field-office sites connected through SharePoint hub navigation. Not every department needs a separate site if its information can be managed more efficiently through an appropriately designed modern SharePoint site structure.
+
 
 ## 5. Project Scope
 
