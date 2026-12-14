@@ -52,33 +52,12 @@ The project aims to:
 
 ### 4.1 Organizational Structure
 
-The following departments will be accommodated:
+The following picture shows the code organizational structure *with various configuration mix up existing  in the six field site offices for departiments and sub departiments existing under program and operations*.
 
-- **Senior managment team (SMT)**
-- **Programs**
-  - Grants
-  - Monitoring, Evaluation, Accountability and Learning (MEAL)
-  - Health
-  - Water, Sanitation and Hygiene (WASH)
-  - Nutrition
-  - Gender-Based Violence (GBV)
-- **Finance**
-- **Human Resources and Administration (HRAD)**
-  - Human Resources (HR)
-  - Administration
-- **Logistics**
-  - Procurement
-  - Warehouse
-  - Fleet
-- **Security**
-- **IT**
-- **Six Field Offices**
-  - HQ-Addis Ababa
-  - Bokolomanyo/Somali
-  - Gambella/Gambella
-  - Harar/Harari
-  - Wolayita Sodo/SNNPR
-  - Shashemene/Oromia
+<img width="1531" height="528" alt="image" src="https://github.com/user-attachments/assets/09e78bc9-0246-457c-8344-b2ac925733ce" />
+
+
+
 
 ### 4.2 Proposed SharePoint Site Architecture
 
