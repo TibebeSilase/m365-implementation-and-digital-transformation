@@ -17,12 +17,18 @@ The organization has six depertiments that are organized into seven departments 
 
 Managing information across headquarters and geographically distributed field offices has been creating  challenges, including:
 
-- Fragmented document storage across individual computers and local file servers.
+- Fragmented document storage across individual computers.
+- Communication chaos as email client is used by all users as a means of communication.
 - Difficulty accessing organizational documents from different field locations.
-- Inefficient document sharing and collaboration between departments.
+- Inefficient document sharing and collaboration among departments.
 - Lack of centralized document management and version control.
 - Inconsistent document approval and review processes.
-- Challenges maintaining information security and controlling access to confidential documents.
+- Challenges maintaining information security and controlling access to confidential documents that include:
+  - Procurment tracker
+  - wharehouse items tracker
+  - fleet dispatching
+  - recruitment tracker
+  - employee list, pipeline
 - Difficulty preserving institutional knowledge when employees leave the organization.
 
 To address these challenges, the organization intends to implement **Microsoft 365e** as its centralized document management, intranet, and collaboration platform.
