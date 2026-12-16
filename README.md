@@ -7,7 +7,7 @@
 
 **Organization type:** *Humanitarian aid organization*
 
-**Project roles:** *SharePoint site administrator (2016-2018) to  MS 365 Tenant adminstrator(2018- )*
+**Project roles:** *SharePoint site administrator (2015-2018) to  MS 365 Tenant adminstrator(2019- )*
 
 ---
 
