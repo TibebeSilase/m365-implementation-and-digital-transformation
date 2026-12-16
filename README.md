@@ -74,11 +74,12 @@ The following picture shows the code organizational structure *with various conf
 
 ### 4.2 Proposed SharePoint Site Architecture
 
-The proposed SharePoint environment will reflect the organization's departmental structure and geographical operations.
-
-<img width="1559" height="683" alt="image" src="https://github.com/user-attachments/assets/302dfbe6-3924-49a0-97e0-4960804420ba" />
+The proposed and implemented SharePoint site architecture was designed with flat +Hub SharePoint architecture as shown below .
 
 
+
+<img width="6850" height="1284" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/db3157a8-70d5-4311-bf43-554aa7946003" /><br>
+  
 | SharePoint site | Main purpose |
 |---|---|
 | Organizational Intranet | Organization-wide communication and resources |
