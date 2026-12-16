@@ -30,6 +30,7 @@ Managing information across headquarters and geographically distributed field of
   - recruitment tracker
   - employee list, pipeline
 - Difficulty preserving institutional knowledge when employees leave the organization.
+- Difficulty/absense of evolving and dynamic executive and operational reporting system  for  senior management and operation teams
 
 To address these challenges, the organization intends to implement **Microsoft 365e** as its centralized document management, intranet, and collaboration platform.
 
