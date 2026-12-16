@@ -3,7 +3,7 @@
 
 **Project type:** *Microsoft 365 | Cloud Collaboration | Document Management | Digital Transformation.* 
 
-**Organizational coverage:** *Seven departments across six field site office with Country head quarter office based in Addis Ababa & its  regional & global offices in Los Angeles-CA/USA  and Split-Croatia.*
+**Organizational coverage:** *Seven departments across six field site office with Country head quarter office based in Addis Ababa & its  regional & global offices.*
 
 **Organization type:** *Humanitarian aid organization*
 
