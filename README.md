@@ -67,7 +67,9 @@ The project aims to:
 
 The following picture shows the code organizational structure *with various configuration mix up existing  in the six field site offices for departiments and sub departiments existing under program and operations*.
 
-<img width="1531" height="528" alt="image" src="https://github.com/user-attachments/assets/09e78bc9-0246-457c-8344-b2ac925733ce" />
+<img width="1808" height="592" alt="image" src="https://github.com/user-attachments/assets/32c8f02e-73c6-41b7-8be4-a2e6c39930de" />
+
+
 
 
 
