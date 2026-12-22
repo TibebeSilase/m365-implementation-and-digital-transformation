@@ -65,7 +65,7 @@ The project aims to:
 
 ### 4.1 Organizational Structure
 
-The following picture shows the code organizational structure *with various configuration mix up existing  in the six field site offices for departiments and sub departiments existing under program and operations*.
+The fundamental organizational structure of the most majority Humanitarian aid organizations operating in Ethiopia is divided in to two major parts under the head of country mission also known as country director. These two parts are program (main function) and Operation (support function). While the subdepartment or function groups under the program unit varies (or uniquely depend on projects configuration), the operation unit part has predictable and consistence departmental configuration. The following picture shows the organizational structure of International Medical Corps for which Microsoft 365 was implemented as digital transformation after Microsoft Enterprise license was donated at the global head quarter.
 
 <img width="1802" height="567" alt="image" src="https://github.com/user-attachments/assets/691ecc33-a9aa-4ef0-8c9e-6c0adea8d3af" />
 <!--- #Add actual -->
