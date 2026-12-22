@@ -67,11 +67,8 @@ The project aims to:
 
 The following picture shows the code organizational structure *with various configuration mix up existing  in the six field site offices for departiments and sub departiments existing under program and operations*.
 
-<img width="1808" height="592" alt="image" src="https://github.com/user-attachments/assets/32c8f02e-73c6-41b7-8be4-a2e6c39930de" />
-
-
-
-
+<img width="1802" height="567" alt="image" src="https://github.com/user-attachments/assets/691ecc33-a9aa-4ef0-8c9e-6c0adea8d3af" />
+<!--- #Add actual -->
 
 
 ### 4.2 Proposed SharePoint Site Architecture
