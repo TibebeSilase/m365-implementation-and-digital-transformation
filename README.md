@@ -77,7 +77,48 @@ The fundamental organizational structure of the most majority Humanitarian aid o
 The proposed and implemented SharePoint site architecture was designed with flat +Hub SharePoint architecture as shown below .
 
 
+```mermaid
+flowchart TB
+    A["Microsoft 365 Tenant"] --> B["SharePoint Online"]
+    B --> C["Organization Intranet / Home Site"]
 
+    C --> D["Program Hub"]
+    C --> E["Corporate Services Hub"]
+    C --> F["Logistics Hub"]
+    C --> G["Field Operations Hub"]
+    C --> H["IT Site"]
+    C --> I["Security Site"]
+
+    D --> D1["Grants Site"]
+    D --> D2["MEAL Site"]
+    D --> D3["Health Site"]
+    D --> D4["WASH Site"]
+    D --> D5["Nutrition Site"]
+    D --> D6["GBV Site"]
+
+    E --> E1["Finance Site"]
+    E --> E2["HR Site"]
+    E --> E3["Administration Site"]
+
+    F --> F1["Procurement Site"]
+    F --> F2["Warehouse Site"]
+    F --> F3["Fleet Site"]
+
+    G --> G1["Field Office 1"]
+    G --> G2["Field Office 2"]
+    G --> G3["Field Office 3"]
+    G --> G4["Field Office 4"]
+    G --> G5["Field Office 5"]
+    G --> G6["Field Office 6"]
+
+    classDef tenant fill:#183B63,color:#fff,stroke:#183B63
+    classDef hub fill:#DCEBFA,color:#17365D,stroke:#4385C5
+    classDef site fill:#E3F2E8,color:#174D2B,stroke:#55A36C
+    class A,B,C tenant
+    class D,E,F,G hub
+    class D1,D2,D3,D4,D5,D6,E1,E2,E3,F1,F2,F3,G1,G2,G3,G4,G5,G6,H,I site
+
+```
 <img width="6850" height="1284" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/db3157a8-70d5-4311-bf43-554aa7946003" /><br>
   
 | SharePoint site | Main purpose |
