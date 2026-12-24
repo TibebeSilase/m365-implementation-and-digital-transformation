@@ -119,7 +119,7 @@ flowchart TB
     class D1,D2,D3,D4,D5,D6,E1,E2,E3,F1,F2,F3,G1,G2,G3,G4,G5,G6,H,I site
 
 ```
-<img width="6850" height="1284" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/db3157a8-70d5-4311-bf43-554aa7946003" /><br>
+
   
 | SharePoint site | Main purpose |
 |---|---|
