@@ -119,7 +119,7 @@ flowchart TB
     class D1,D2,D3,D4,D5,D6,E1,E2,E3,F1,F2,F3,G1,G2,G3,G4,G5,G6,H,I site
 
 ```
-
+Pic: flat-Architecture approached used to organize and share resources on SharePoint online.
   
 | SharePoint site | Main purpose |
 |---|---|
