@@ -67,7 +67,8 @@ The project aims to:
 
 The fundamental organizational structure of the most majority Humanitarian aid organizations operating in Ethiopia is divided in to two major parts under the head of country mission also known as country director. These two parts are program (main function) and Operation (support function). While the subdepartment or function groups under the program unit varies (or uniquely depend on projects configuration), the operation unit part has predictable and consistence departmental configuration. The following picture shows universal model of the organizational structure of International Medical Corps-Ethiopia mission for which Microsoft 365 was implemented as digital transformation after Microsoft Enterprise license was donated. 
 
-<img width="1619" height="534" alt="image" src="https://github.com/user-attachments/assets/bf28a9c3-c9c3-4f67-b5b7-ad80b81bf658" />
+<img width="1266" height="594" alt="Screenshot 2026-12-29 023055" src="https://github.com/user-attachments/assets/7af2600b-7ed6-441f-8a6b-3fbf8be6c8b9" />
+
 
 <!--- #Add actual -->
 
